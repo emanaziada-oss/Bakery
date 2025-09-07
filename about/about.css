@@ -1,0 +1,78 @@
+
+/* .ourStory img{
+    width:
+    height:
+    
+} */
+
+
+.img-box {
+    /* display: inline-block; */
+    /* width: 625px; */
+    height:  340px;
+    margin: 0 10px;
+    /* border-radius: 20px; */
+    overflow: hidden;
+    /* ده اللي بيقص الزيادة */
+    position: relative;
+    border-radius: 20px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* الصورة تملى الإطار */
+    border-radius: 20px;
+    transition: transform 0.5s ease;
+}
+
+.img-box img:hover {
+    transform: scale(1.2);
+    /* هتكبر جوا بس */
+}
+.vLine{
+    position: relative;
+    height: 100%;
+
+}
+.vLine::after{
+    content: "";
+    position: absolute;
+    right: 56px;
+    top: 0px;
+    height: 100%;
+    width: 5px;
+    background-color: var(--color);
+}
+.vLine .arrow{
+    position: absolute;
+    right: -4px;
+    top: 150px ;
+}
+.vLine .arrow2{
+    position: absolute;
+    left: -33px;
+    top:50% ;
+}
+.vLine .arrow3{
+    position: absolute;
+    right: -4px;
+    bottom: 200px ;
+}
+.text-box{
+    width: auto;
+    margin: auto;
+    /* padding-right: 3%;
+    padding-left: 3%; */
+
+}
+
+
+.bg-img{
+    width: 100vw;
+    height: 418px;
+    background-image: url(../img/about/Rectangle\ 40.png);
+    background-attachment: fixed;
+    background-size: cover;
+}

@@ -1,0 +1,171 @@
+
+
+header {
+    background-image: url("https://www.bourkestreetbakery.com.au/wp-content/uploads/2024/07/Surry-Hills-3-copy-1300x650.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 85vh;
+}
+
+.header-text {
+    /* background-color: rgba(250, 235, 215, 0.459); */
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.menu-section {
+    margin-top: var(--mainMargin);
+    margin-bottom: var(--smallMargin);
+}
+
+h3,
+h4 {
+    font-family: "Montez", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3 {
+    font-size: 63px;
+}
+
+button.hover-button:hover {
+    color: white;
+}
+h4 {
+    font-size: 32px;
+}
+
+.wood {
+    background-image: url(../img/wood-background.jpg);
+    padding: 40px;
+
+}
+
+.wave {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    margin-top: var(--mainMargin);
+}
+
+.wave::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 55px;
+    /* نفس طول الصورة الأصلية */
+    background-image: url("https://www.alessibakery.com/wp-content/themes/alessi/img/border-bottom.png");
+    background-repeat: repeat-x;
+    /* تكرار على محور X */
+    background-size: auto 100%;
+    /* يخليها تتظبط بالطول */
+}
+
+.wave::after {
+    content: "";
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    height: 55px;
+    /* نفس طول الصورة الأصلية */
+    background-image: url("https://www.alessibakery.com/wp-content/themes/alessi/img/border-bottom.png");
+    background-repeat: repeat-x;
+    /* تكرار على محور X */
+    background-size: auto 100%;
+    /* يخليها تتظبط بالطول */
+    transform: rotate(180deg);
+}
+
+.cakeinwood {
+    width: 300px;
+    height: 470px;
+    /* height: 50%; */
+    overflow: hidden;
+    border-radius: 33px;
+    /* position: relative; */
+    filter: drop-shadow(4px 4px 16px rgba(0, 0, 0, 0.2));
+    box-shadow: black 5px 5px 10px;
+}
+
+.cakeinwood img {
+    position: relative;
+    width: auto;
+    height: auto;
+    right: 230px;
+    bottom: 33px;
+
+}
+
+.best-selling {
+    margin-top: var(--mainMargin);
+}
+
+.elipse {
+    position: relative;
+    text-align: center;
+    padding: 100px 0;
+    background: var(--backColor);
+}
+
+.elipseone {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    clip-path: ellipse(70% 100% at 50% 0%);
+    background: var(--backColor);
+    z-index: 10;
+}
+
+.elipsetwo {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    clip-path: ellipse(70% 100% at 50% 100%);
+    background: var(--backColor);
+
+}
+
+
+.img-box {
+    display: inline-block;
+    width: 200px;
+    height: 300px;
+    margin: 0 10px;
+    /* border-radius: 20px; */
+    overflow: hidden;
+    /* ده اللي بيقص الزيادة */
+    position: relative;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* الصورة تملى الإطار */
+    /* border-radius: 20px; */
+    transition: transform 0.5s ease;
+}
+
+.img-box img:hover {
+    transform: scale(1.2);
+    /* هتكبر جوا بس */
+}
+
+/* ========== Fresh ================ */
+.fresh {
+    background-image: url(../img/sub-home.jpg);
+    background-attachment: fixed;
+    color: white;
+    height: 80vh;
+}
+
+

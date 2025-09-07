@@ -1,0 +1,17 @@
+:root {
+    --mainMargin: 50px;
+    --smallMargin: 30px;
+    --backColor: #fff8f0;
+    --color: rgb(87, 48, 0);
+}
+
+
+
+body {
+    font-family: "Delius Swash Caps", cursive;
+    font-weight: 500;
+    font-style: normal;
+    background-color: var(--backColor);
+    color: var(--color);
+
+}

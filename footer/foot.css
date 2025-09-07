@@ -1,0 +1,79 @@
+/* =======join============= */
+.JoinSection{
+    height: 60vh;
+}
+.Join {
+    margin-top: var(--mainMargin);
+    margin-bottom: var(--smallMargin);
+}
+
+
+/* ......................... start social-gallery.......................  */
+.head-section .main {
+    font-size: 1.875rem;
+    font-weight: 500;
+    line-height: 2.5rem;
+    color: #212129;
+    font-style: normal;
+}
+
+.social-gallery {
+    background-color: #c7b9a9;
+    height: fit-content;
+
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.social-icons i {
+    font-size: 30px;
+    margin: 0 15px;
+    color: black;
+    transition: color 0.3s;
+    cursor: pointer;
+    text-align: center;
+}
+
+.social-icons i:hover {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.cards {
+    border: none;
+}
+
+.cards .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.cards:hover .overlay {
+    opacity: 1;
+}
+
+/* ...........................end social-gallery........................  */
+/* ...........................Footer........................  */
+
+footer{
+    margin-top: var(--mainMargin);
+    margin-bottom: var(--smallMargin);
+
+}
+footer p:hover{
+    text-decoration: underline;
+}
